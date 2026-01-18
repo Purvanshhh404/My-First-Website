@@ -1,0 +1,30 @@
+ <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .nav {
+            background-color: gray;
+            overflow: hidden;
+        }
+
+        .nav a {
+            float: left;
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        .nav a:hover {
+            background-color: black;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        h1 {
+            color: black;
+        }
+    </style>
